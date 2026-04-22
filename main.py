@@ -5,7 +5,7 @@ def even_list(int_list: List[int]) -> List[int]:
     return [num for num in int_list if num % 2 == 0]
 
 # Function 2
-def sum_of_squares_of_even(even_int_list: List[int]) -> int:
+def sum_of_squares_of_even(even_int_list):
     return sum(num**2 for num in even_int_list)
 
 # Main function
